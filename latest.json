@@ -1,0 +1,7 @@
+{
+ "versionCode": 33,
+ "versionName": "3.0.22",
+ "sha256": "aa35b6497f7c74b301b700fed2799b7737c5d5be1d636327feaf9c6abe99a500",
+ "size": 26701874,
+ "notes": "• Head units that show up over Bluetooth as \"Topway\" (the maker behind Zesqaa and similar screens) are recognised as car stereos in the car chooser."
+}
